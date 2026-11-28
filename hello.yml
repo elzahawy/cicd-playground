@@ -1,0 +1,10 @@
+name: Hello Robot
+
+on: [push]          # 👈 TRIGGER: wake up when code is pushed
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest     # 👈 the robot's computer
+    steps:
+      - name: Say hi
+        run: echo "Hello, I am a robot! 🤖"
